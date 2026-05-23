@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal Login | NovaScholars</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="auth-page">
+    <section class="auth-layout">
+      <div class="auth-showcase">
+        <a class="brand" href="../index.html"><span class="brand-mark">NS</span><span>NovaScholars</span></a>
+        <div><span class="eyebrow">Student access</span><h1>Your academic command center.</h1><p class="muted">Attendance, assignments, resources, results, fees, timetable, and notifications in one premium dashboard.</p></div>
+        <div class="grid-2"><div class="metric-card"><span class="metric-value">94%</span><span class="metric-label">Attendance</span></div><div class="metric-card"><span class="metric-value">A+</span><span class="metric-label">Current grade</span></div></div>
+      </div>
+      <div class="auth-card">
+        <div class="mini-top"><h2>Student Login</h2><button class="theme-toggle" data-theme-toggle>DM</button></div>
+        <form class="form-grid" data-validate data-success="Demo login ready. Opening student dashboard.">
+          <input class="field" required placeholder="Student ID">
+          <input class="field" required type="password" placeholder="Password">
+          <div class="mini-top"><label class="muted"><input type="checkbox"> Remember me</label><a class="muted" href="#">Forgot password?</a></div>
+          <a class="btn" href="student-dashboard.html">Login to Portal</a>
+        </form>
+        <div class="login-links"><a class="tag" href="teacher-login.html">Teacher Login</a><a class="tag" href="admin-login.html">Admin Login</a><a class="tag" href="../index.html">Back Home</a></div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

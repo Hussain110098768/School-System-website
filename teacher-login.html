@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Portal Login | NovaScholars</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="auth-page">
+    <section class="auth-layout">
+      <div class="auth-showcase">
+        <a class="brand" href="../index.html"><span class="brand-mark">NS</span><span>NovaScholars</span></a>
+        <div><span class="eyebrow">Teacher workspace</span><h1>Plan, assess, and guide every class.</h1><p class="muted">A professional authentication interface for attendance, assignments, results, timetable, salary, and class analytics.</p></div>
+        <div class="glass-card chart-card"><strong>Class progress</strong><canvas class="mini-chart" data-values="48,57,66,73,80,86"></canvas></div>
+      </div>
+      <div class="auth-card">
+        <div class="mini-top"><h2>Teacher Login</h2><button class="theme-toggle" data-theme-toggle>DM</button></div>
+        <form class="form-grid" data-validate>
+          <input class="field" required placeholder="Teacher email">
+          <input class="field" required type="password" placeholder="Password">
+          <select class="field"><option>Academic Session 2026</option><option>Academic Session 2025</option></select>
+          <a class="btn" href="teacher-dashboard.html">Open Teacher Dashboard</a>
+        </form>
+        <div class="login-links"><a class="tag" href="student-login.html">Student Login</a><a class="tag" href="admin-login.html">Admin Login</a><a class="tag" href="../index.html">Back Home</a></div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

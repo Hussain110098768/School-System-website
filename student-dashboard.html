@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard | NovaScholars</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html"><span class="brand-mark">NS</span><span>Student</span></a>
+      <div class="side-section">Portal</div>
+      <a class="side-link active" href="student-dashboard.html"><span>DB Dashboard</span></a>
+      <a class="side-link" href="fee-management.html"><span>FE Fees</span></a>
+      <a class="side-link" href="#"><span>RS Results</span></a>
+      <div class="side-group"><button class="side-group-toggle"><span>AC Academics</span><b>+</b></button><div class="side-submenu"><a class="side-link" href="#">Assignments</a><a class="side-link" href="#">Resources</a><a class="side-link" href="#">Timetable</a></div></div>
+      <a class="side-link" href="../index.html"><span>HM Home</span></a>
+    </aside>
+    <main class="dash-main">
+      <header class="dash-topbar">
+        <button class="icon-btn dash-menu" data-sidebar-toggle>MN</button>
+        <input class="search-box" placeholder="Search classes, notices, resources">
+        <div class="nav-actions">
+          <span class="tag" data-clock>00:00:00</span>
+          <div class="notification-wrap"><button class="icon-btn" data-dropdown="studentNotices">NT</button><div class="dropdown" id="studentNotices"><strong>Notifications</strong><p class="muted">Math quiz moved to Friday.</p><p class="muted">Fee voucher is ready for download.</p></div></div>
+          <button class="theme-toggle" data-theme-toggle>DM</button>
+        </div>
+      </header>
+      <section class="dash-content">
+        <div class="dash-heading"><div><span class="eyebrow">Student dashboard</span><h1>Welcome back, Ayaan.</h1></div><button class="btn" data-modal-open="voucherModal">Download Voucher</button></div>
+        <div class="grid-4">
+          <article class="dash-card"><span class="dash-value">96%</span><span class="dash-label">Attendance</span><div class="progress"><span style="--value:96%"></span></div></article>
+          <article class="dash-card"><span class="dash-value">$320</span><span class="dash-label">Fee due</span><div class="progress"><span style="--value:72%"></span></div></article>
+          <article class="dash-card"><span class="dash-value">12</span><span class="dash-label">Assignments</span><div class="progress"><span style="--value:58%"></span></div></article>
+          <article class="dash-card"><span class="dash-value">A</span><span class="dash-label">Academic grade</span><div class="progress"><span style="--value:88%"></span></div></article>
+        </div>
+        <div class="dash-grid" style="margin-top:18px">
+          <div class="grid-2">
+            <article class="profile-card"><div class="avatar">AS</div><div><h3>Ayaan Siddiqui</h3><p class="muted">Grade 8 Blue, Roll 18, House Orion</p></div></article>
+            <article class="dash-card chart-card"><div class="mini-top"><strong>Performance</strong><span class="tag">Term 2</span></div><canvas class="mini-chart" data-values="71,76,73,82,88,91"></canvas></article>
+            <article class="dash-card"><h3>Timetable</h3><p class="muted">08:30 Mathematics<br>09:25 Physics Lab<br>10:40 English Literature<br>12:00 Computer Science</p></article>
+            <article class="dash-card"><h3>Resources</h3><p class="muted">Download notes, lab manual, exam planner, and revision pack.</p><button class="btn secondary">Open Library</button></article>
+          </div>
+          <aside class="grid-2">
+            <article class="dash-card"><h3>Assignments</h3><p class="muted">3 pending submissions and 2 teacher comments awaiting review.</p></article>
+            <article class="notice-panel"><h3>Notifications</h3><p class="muted">Sports trials open Monday. Bring permission slip.</p><p class="muted">Parent meeting slots available.</p></article>
+            <div class="calendar-widget"><div class="mini-top"><strong>Calendar</strong><span class="tag">Now</span></div><div class="calendar-grid" data-calendar></div></div>
+          </aside>
+        </div>
+        <div class="table-wrap" style="margin-top:18px">
+          <table><thead><tr><th>Subject</th><th>Teacher</th><th>Result</th><th>Status</th></tr></thead><tbody><tr><td>Mathematics</td><td>Ms. Lina</td><td>91%</td><td><span class="status active">Excellent</span></td></tr><tr><td>Physics</td><td>Mr. Ryan</td><td>87%</td><td><span class="status paid">Strong</span></td></tr><tr><td>English</td><td>Ms. Sara</td><td>79%</td><td><span class="status pending">Improve</span></td></tr></tbody></table>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="modal-backdrop" id="voucherModal"><div class="modal"><div class="modal-head"><h3>Fee Voucher</h3><button class="close-modal" data-modal-close>CL</button></div><p class="muted">Voucher UI generated for May 2026. Backend download wiring can be added later.</p><button class="btn" data-modal-close>Download Mock Voucher</button></div></div>
+  <script src="app.js"></script>
+</body>
+</html>

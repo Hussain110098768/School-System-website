@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fee Management | NovaScholars</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html"><span class="brand-mark">NS</span><span>Fees</span></a>
+      <div class="side-section">Finance</div>
+      <a class="side-link" href="admin-dashboard.html"><span>DB Admin ERP</span></a>
+      <a class="side-link active" href="fee-management.html"><span>FM Fee Dashboard</span></a>
+      <a class="side-link" href="student-dashboard.html"><span>ST Student View</span></a>
+      <a class="side-link" href="../index.html"><span>HM Home</span></a>
+    </aside>
+    <main class="dash-main">
+      <header class="dash-topbar"><button class="icon-btn dash-menu" data-sidebar-toggle>MN</button><input class="search-box" placeholder="Search invoice, student, month"><div class="nav-actions"><span class="tag" data-clock>00:00:00</span><button class="icon-btn" data-dropdown="feeAlerts">NT</button><div class="dropdown" id="feeAlerts"><strong>Fee alerts</strong><p class="muted">Late fee warning issued to 42 families.</p><p class="muted">Voucher batch ready.</p></div><button class="theme-toggle" data-theme-toggle>DM</button></div></header>
+      <section class="dash-content">
+        <div class="dash-heading"><div><span class="eyebrow">Modern payment dashboard</span><h1>Fee management and vouchers.</h1></div><button class="btn" data-modal-open="voucherModal">Download Voucher</button></div>
+        <div class="grid-4">
+          <article class="fee-card"><h3>Collected</h3><span class="dash-value">$842k</span><span class="status paid">Paid</span></article>
+          <article class="fee-card"><h3>Outstanding</h3><span class="dash-value">$92k</span><span class="status unpaid">Unpaid</span></article>
+          <article class="fee-card"><h3>Partial</h3><span class="dash-value">$31k</span><span class="status pending">Pending</span></article>
+          <article class="fee-card"><h3>Late warnings</h3><span class="dash-value">42</span><span class="status danger">Action</span></article>
+        </div>
+        <div class="dash-grid" style="margin-top:18px">
+          <div>
+            <article class="dash-card chart-card"><div class="mini-top"><strong>Payment history</strong><span class="tag">6 months</span></div><canvas class="mini-chart" data-values="48,58,69,71,84,92"></canvas></article>
+            <div class="table-wrap" style="margin-top:18px"><table><thead><tr><th>Month</th><th>Student</th><th>Amount</th><th>Status</th><th>Warning</th></tr></thead><tbody><tr><td>May 2026</td><td>Ayaan Siddiqui</td><td>$320</td><td><span class="status paid">Paid</span></td><td>None</td></tr><tr><td>May 2026</td><td>Mina Roberts</td><td>$320</td><td><span class="status unpaid">Unpaid</span></td><td>Late fee +$25</td></tr><tr><td>May 2026</td><td>Omar Chen</td><td>$180</td><td><span class="status pending">Partial</span></td><td>Reminder</td></tr><tr><td>April 2026</td><td>Sara Lee</td><td>$390</td><td><span class="status paid">Paid</span></td><td>None</td></tr></tbody></table></div>
+          </div>
+          <aside class="grid-2">
+            <article class="notice-panel"><h3>Late Fee Warning</h3><p class="muted">Automated warning cards are ready for SMS/email backend integration.</p><button class="btn warning">Send Batch Warning</button></article>
+            <article class="dash-card"><h3>Voucher UI</h3><p class="muted">Generate monthly, quarterly, or custom student vouchers.</p><select class="field"><option>May 2026</option><option>June 2026</option></select></article>
+            <article class="dash-card"><h3>Collection Progress</h3><div class="progress"><span style="--value:82%"></span></div><p class="muted">82% completed this month.</p></article>
+            <div class="calendar-widget"><div class="mini-top"><strong>Calendar</strong><span class="tag">Due dates</span></div><div class="calendar-grid" data-calendar></div></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="modal-backdrop" id="voucherModal"><div class="modal"><div class="modal-head"><h3>Download Voucher</h3><button class="close-modal" data-modal-close>CL</button></div><form class="form-grid" data-validate><input class="field" required placeholder="Student ID"><select class="field"><option>May 2026</option><option>June 2026</option></select><button class="btn" type="submit">Generate Voucher</button></form></div></div>
+  <script src="app.js"></script>
+</body>
+</html>

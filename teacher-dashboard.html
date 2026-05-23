@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Dashboard | NovaScholars</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html"><span class="brand-mark">NS</span><span>Teacher</span></a>
+      <div class="side-section">Teaching</div>
+      <a class="side-link active" href="teacher-dashboard.html"><span>DB Dashboard</span></a>
+      <a class="side-link" href="#"><span>CL Classes</span></a>
+      <a class="side-link" href="#"><span>AT Attendance</span></a>
+      <a class="side-link" href="#"><span>AS Assignments</span></a>
+      <a class="side-link" href="#"><span>PY Payroll</span></a>
+      <a class="side-link" href="../index.html"><span>HM Home</span></a>
+    </aside>
+    <main class="dash-main">
+      <header class="dash-topbar"><button class="icon-btn dash-menu" data-sidebar-toggle>MN</button><input class="search-box" placeholder="Search classes, students, submissions"><div class="nav-actions"><span class="tag" data-clock>00:00:00</span><button class="icon-btn" data-dropdown="teacherNotes">NT</button><div class="dropdown" id="teacherNotes"><strong>Teacher alerts</strong><p class="muted">Grade 8 reports due tomorrow.</p><p class="muted">Salary statement available.</p></div><button class="theme-toggle" data-theme-toggle>DM</button></div></header>
+      <section class="dash-content">
+        <div class="dash-heading"><div><span class="eyebrow">Teacher dashboard</span><h1>Class operations cockpit.</h1></div><button class="btn" data-modal-open="uploadModal">Upload Assignment</button></div>
+        <div class="grid-4">
+          <article class="dash-card"><span class="dash-value">6</span><span class="dash-label">Classes today</span></article>
+          <article class="dash-card"><span class="dash-value">184</span><span class="dash-label">Students</span></article>
+          <article class="dash-card"><span class="dash-value">27</span><span class="dash-label">Submissions pending</span></article>
+          <article class="dash-card"><span class="dash-value">$4.8k</span><span class="dash-label">Salary cleared</span></article>
+        </div>
+        <div class="dash-grid" style="margin-top:18px">
+          <div>
+            <div class="grid-2">
+              <article class="profile-card"><div class="avatar">RK</div><div><h3>Ryan Khan</h3><p class="muted">STEM Faculty, Robotics Lead</p></div></article>
+              <article class="dash-card"><h3>Attendance Management</h3><p class="muted">Grade 8 Blue: 31 present, 2 absent, 1 late.</p><button class="btn secondary">Mark Attendance</button></article>
+              <article class="dash-card chart-card"><div class="mini-top"><strong>Class Analytics</strong><span class="tag">Live</span></div><canvas class="mini-chart" data-values="55,62,70,77,81,89" data-type="bar"></canvas></article>
+              <article class="dash-card"><h3>Timetable Management</h3><p class="muted">Physics Lab, Robotics Studio, Project Review, Mentor Hour.</p></article>
+            </div>
+            <div class="table-wrap" style="margin-top:18px"><table><thead><tr><th>Student</th><th>Class</th><th>Score</th><th>Progress</th></tr></thead><tbody><tr><td>Ayaan Siddiqui</td><td>8 Blue</td><td>91%</td><td><span class="status active">High</span></td></tr><tr><td>Mina Roberts</td><td>8 Blue</td><td>84%</td><td><span class="status paid">Stable</span></td></tr><tr><td>Omar Chen</td><td>9 Silver</td><td>68%</td><td><span class="status pending">Watch</span></td></tr></tbody></table></div>
+          </div>
+          <aside class="grid-2">
+            <article class="notice-panel"><h3>Notifications</h3><p class="muted">Faculty briefing at 2:30 PM.</p><p class="muted">Upload midterm rubric by Friday.</p></article>
+            <article class="dash-card"><h3>Assignment Upload UI</h3><input class="field" placeholder="Assignment title"><button class="btn" style="margin-top:12px">Publish Draft</button></article>
+            <div class="calendar-widget"><div class="mini-top"><strong>Calendar</strong><span class="tag">Now</span></div><div class="calendar-grid" data-calendar></div></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="modal-backdrop" id="uploadModal"><div class="modal"><div class="modal-head"><h3>Upload Assignment</h3><button class="close-modal" data-modal-close>CL</button></div><form class="form-grid" data-validate><input class="field" required placeholder="Assignment title"><textarea class="field" required placeholder="Instructions"></textarea><button class="btn" type="submit">Save Assignment</button></form></div></div>
+  <script src="app.js"></script>
+</body>
+</html>

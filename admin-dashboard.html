@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin ERP Dashboard | NovaScholars</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html"><span class="brand-mark">NS</span><span>Admin ERP</span></a>
+      <div class="side-section">Operations</div>
+      <a class="side-link active" href="admin-dashboard.html"><span>DB Overview</span></a>
+      <a class="side-link" href="fee-management.html"><span>FM Fee Management</span></a>
+      <div class="side-group open"><button class="side-group-toggle"><span>MG Management</span><b>+</b></button><div class="side-submenu"><a class="side-link" href="#students">Students</a><a class="side-link" href="#teachers">Teachers</a><a class="side-link" href="#reports">Reports</a></div></div>
+      <a class="side-link" href="#settings"><span>ST Settings</span></a>
+      <a class="side-link" href="../index.html"><span>HM Home</span></a>
+    </aside>
+    <main class="dash-main">
+      <header class="dash-topbar">
+        <button class="icon-btn dash-menu" data-sidebar-toggle>MN</button>
+        <input class="search-box" placeholder="Search students, teachers, invoices, reports">
+        <div class="nav-actions">
+          <span class="tag" data-clock>00:00:00</span>
+          <div class="notification-wrap"><button class="icon-btn" data-dropdown="adminAlerts">NT</button><div class="dropdown" id="adminAlerts"><strong>Admin alerts</strong><p class="muted">42 unpaid invoices need follow-up.</p><p class="muted">New admissions report generated.</p><p class="muted">Late fee warning batch queued.</p></div></div>
+          <div class="profile-wrap"><button class="icon-btn" data-dropdown="adminProfile">AD</button><div class="dropdown" id="adminProfile"><strong>Admin Profile</strong><p class="muted">Super Admin, Main Campus</p><a class="tag" href="admin-login.html">Sign out</a></div></div>
+          <button class="theme-toggle" data-theme-toggle>DM</button>
+        </div>
+      </header>
+      <section class="dash-content">
+        <div class="dash-heading"><div><span class="eyebrow">Enterprise ERP dashboard</span><h1>School operations at a glance.</h1></div><button class="btn" data-modal-open="announcementModal">Create Announcement</button></div>
+        <div class="grid-4">
+          <article class="dash-card"><span class="dash-value" data-count="2400">0</span><span class="dash-label">Students enrolled</span></article>
+          <article class="dash-card"><span class="dash-value" data-count="180">0</span><span class="dash-label">Teachers active</span></article>
+          <article class="dash-card"><span class="dash-value">$842k</span><span class="dash-label">Fees collected</span></article>
+          <article class="dash-card"><span class="dash-value">42</span><span class="dash-label">Late fee warnings</span></article>
+        </div>
+        <div class="dash-grid" style="margin-top:18px">
+          <div>
+            <div class="grid-2">
+              <article class="dash-card chart-card"><div class="mini-top"><strong>Revenue analytics</strong><span class="tag">Monthly</span></div><canvas class="mini-chart" data-values="52,68,61,79,86,92"></canvas></article>
+              <article class="dash-card chart-card"><div class="mini-top"><strong>Enrollment mix</strong><span class="tag">Campus</span></div><canvas class="mini-chart" data-type="bar" data-values="88,74,62,54,47,38"></canvas></article>
+              <article class="dash-card" id="settings"><h3>Settings</h3><p class="muted">Role permissions, session setup, fee heads, grading bands, notification templates.</p><button class="btn secondary">Open Settings</button></article>
+              <article class="dash-card" id="reports"><h3>Reports</h3><p class="muted">Admissions funnel, finance summaries, attendance heatmaps, staff workload, and result sheets.</p><button class="btn secondary">Generate Report</button></article>
+            </div>
+            <div class="table-wrap" id="students" style="margin-top:18px"><table><thead><tr><th>Student</th><th>Grade</th><th>Fee</th><th>Warning</th></tr></thead><tbody><tr><td>Ayaan Siddiqui</td><td>8 Blue</td><td><span class="status paid">Paid</span></td><td>None</td></tr><tr><td>Mina Roberts</td><td>6 Green</td><td><span class="status unpaid">Unpaid</span></td><td>Late fee active</td></tr><tr><td>Omar Chen</td><td>9 Silver</td><td><span class="status pending">Partial</span></td><td>Reminder sent</td></tr></tbody></table></div>
+            <div class="table-wrap" id="teachers" style="margin-top:18px"><table><thead><tr><th>Teacher</th><th>Department</th><th>Classes</th><th>Status</th></tr></thead><tbody><tr><td>Ryan Khan</td><td>STEM</td><td>6</td><td><span class="status active">Active</span></td></tr><tr><td>Lina Shah</td><td>English</td><td>5</td><td><span class="status active">Active</span></td></tr><tr><td>James Parker</td><td>Counseling</td><td>4</td><td><span class="status pending">Review</span></td></tr></tbody></table></div>
+          </div>
+          <aside class="grid-2">
+            <article class="notice-panel"><h3>Activity Logs</h3><p class="muted">Finance exported monthly reconciliation.</p><p class="muted">Admissions team added 18 inquiries.</p><p class="muted">Admin updated grade fee structure.</p></article>
+            <article class="dash-card"><h3>Announcement Management</h3><input class="field" placeholder="Announcement title"><button class="btn" style="margin-top:12px">Publish</button></article>
+            <article class="dash-card"><h3>Paid vs Unpaid</h3><div class="progress"><span style="--value:82%"></span></div><p class="muted">82% monthly fee collection completed.</p></article>
+            <div class="calendar-widget"><div class="mini-top"><strong>Calendar</strong><span class="tag">Now</span></div><div class="calendar-grid" data-calendar></div></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="modal-backdrop" id="announcementModal"><div class="modal"><div class="modal-head"><h3>Create Announcement</h3><button class="close-modal" data-modal-close>CL</button></div><form class="form-grid" data-validate><input class="field" required placeholder="Title"><textarea class="field" required placeholder="Announcement details"></textarea><button class="btn" type="submit">Publish Announcement</button></form></div></div>
+  <script src="app.js"></script>
+</body>
+</html>

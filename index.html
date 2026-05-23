@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaScholars School ERP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loading-screen"><div class="loader" aria-label="Loading"></div></div>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="index.html"><span class="brand-mark">NS</span><span>NovaScholars</span></a>
+      <div class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="student-login.html">Student Portal</a>
+        <a href="teacher-login.html">Teacher Portal</a>
+        <a href="admin-login.html">Admin</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" data-theme-toggle title="Toggle theme">DM</button>
+        <button class="menu-toggle" title="Open menu">MN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">International school ERP interface</span>
+          <h1>NovaScholars</h1>
+          <p>A premium, futuristic school management platform experience for admissions, student success, teaching operations, finance, analytics, and administration.</p>
+          <div class="hero-actions">
+            <a class="btn" href="admissions.html">Apply Online</a>
+            <a class="btn secondary" href="admin-dashboard.html">View ERP Dashboard</a>
+          </div>
+          <div class="stats-strip">
+            <div class="stat-card"><span class="stat-value" data-count="2400" data-suffix="+">0</span><span class="stat-label">Students</span></div>
+            <div class="stat-card"><span class="stat-value" data-count="180" data-suffix="+">0</span><span class="stat-label">Faculty</span></div>
+            <div class="stat-card"><span class="stat-value" data-count="98" data-suffix="%">0</span><span class="stat-label">Parent satisfaction</span></div>
+            <div class="stat-card"><span class="stat-value" data-count="32" data-suffix="+">0</span><span class="stat-label">Smart labs</span></div>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="orbit-board">
+            <div class="mini-top">
+              <span class="status-pill"><span class="dot"></span> Live campus operations</span>
+              <span class="tag" data-clock>00:00:00</span>
+            </div>
+            <div class="hero-metrics">
+              <div class="metric-card"><span class="metric-value">96%</span><span class="metric-label">Attendance today</span></div>
+              <div class="metric-card"><span class="metric-value">734</span><span class="metric-label">Fees reconciled</span></div>
+              <div class="metric-card"><span class="metric-value">48</span><span class="metric-label">Open assignments</span></div>
+              <div class="metric-card"><span class="metric-value">12</span><span class="metric-label">Announcements</span></div>
+            </div>
+            <div class="glass-card chart-card">
+              <div class="mini-top"><strong>Academic momentum</strong><span class="tag">AI-ready UI</span></div>
+              <canvas class="mini-chart" data-values="42,58,61,76,72,88,93"></canvas>
+            </div>
+            <div class="glass-card">
+              <strong>Next Event</strong>
+              <p class="muted">STEM Expo, robotics lab demos, parent analytics briefing, and scholarship ceremony.</p>
+              <button class="btn secondary" data-modal-open="eventModal">Preview Event</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Feature suite</span>
+        <h2 class="section-title">Built like a serious school operating system.</h2>
+        <p class="section-lead">Every interface is ready for real workflows: attendance, fees, admissions, results, assignments, notifications, reporting, and role-based portals.</p>
+        <div class="grid-4" style="margin-top:28px">
+          <article class="feature-card"><div class="feature-icon">01</div><h3>Admissions CRM</h3><p class="muted">Modern inquiry forms, process stages, requirements, interview tracking, and fee visibility.</p></article>
+          <article class="feature-card"><div class="feature-icon">02</div><h3>Academic Dashboards</h3><p class="muted">Performance charts, assignments, resources, timetables, and digital result panels.</p></article>
+          <article class="feature-card"><div class="feature-icon">03</div><h3>Finance Control</h3><p class="muted">Paid/unpaid tracking, voucher downloads, warnings, monthly history, and fee analytics.</p></article>
+          <article class="feature-card"><div class="feature-icon">04</div><h3>Admin ERP</h3><p class="muted">Enterprise tables, activity logs, announcement control, reports, settings, and analytics.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="container grid-3">
+        <article class="testimonial"><h3>Parent Experience</h3><p class="muted">"The portal makes fees, attendance, circulars, and academic updates feel effortless and transparent."</p><strong>Maria A.</strong></article>
+        <article class="testimonial"><h3>Teacher Experience</h3><p class="muted">"Class management, assignment uploads, and performance insights are beautifully organized."</p><strong>Daniel K.</strong></article>
+        <article class="testimonial"><h3>Admin Experience</h3><p class="muted">"The dashboard gives leadership a premium command center for daily operations."</p><strong>Sarah M.</strong></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Faculty showcase</span>
+        <h2 class="section-title">Global faculty, modern classrooms.</h2>
+        <div class="grid-4" style="margin-top:26px">
+          <article class="faculty-card"><div class="avatar">AM</div><h3>Dr. Ayesha Malik</h3><p class="muted">Principal, academic leadership</p></article>
+          <article class="faculty-card"><div class="avatar">RK</div><h3>Ryan Khan</h3><p class="muted">STEM and robotics lead</p></article>
+          <article class="faculty-card"><div class="avatar">LS</div><h3>Lina Shah</h3><p class="muted">Cambridge curriculum director</p></article>
+          <article class="faculty-card"><div class="avatar">JP</div><h3>James Parker</h3><p class="muted">Student success counselor</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="container split">
+        <div>
+          <span class="eyebrow">Events and announcements</span>
+          <h2 class="section-title">Campus pulse, always current.</h2>
+          <p class="section-lead">Elegant event cards and live-style announcement panels are designed for real school communications.</p>
+        </div>
+        <div class="grid-2">
+          <article class="event-card"><span class="tag">May 28</span><h3>Robotics Expo</h3><p class="muted">Student teams showcase autonomous prototypes.</p></article>
+          <article class="event-card"><span class="tag">Jun 04</span><h3>Parent Analytics Day</h3><p class="muted">Progress briefings with class mentors.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="section-title">Quick answers.</h2>
+        <div class="faq-list">
+          <article class="faq-item"><button>Is this frontend only?<span>+</span></button><div class="faq-answer">Yes. The current project is a static HTML, CSS, and JavaScript frontend ready for backend integration later.</div></article>
+          <article class="faq-item"><button>Are the portals designed as real dashboards?<span>+</span></button><div class="faq-answer">Yes. Student, teacher, and admin dashboards include navigation, tables, charts, forms, notifications, and operational widgets.</div></article>
+          <article class="faq-item"><button>Does it support mobile?<span>+</span></button><div class="faq-answer">Yes. The layout adapts across mobile, tablet, and desktop with responsive navigation and sidebar controls.</div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html"><span class="brand-mark">NS</span><span>NovaScholars</span></a><p>Premium school ERP frontend for modern academic institutions.</p></div>
+      <div><h4>Explore</h4><a href="about.html">About</a><a href="admissions.html">Admissions</a><a href="pages/contact.html">Contact</a></div>
+      <div><h4>Portals</h4><a href="student-login.html">Student</a><a href="teacher-login.html">Teacher</a><a href="pages/admin-login.html">Admin</a></div>
+      <div><h4>Contact</h4><p>info@novascholars.edu</p><p>+1 555 0198</p></div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="eventModal">
+    <div class="modal">
+      <div class="modal-head"><h3>Robotics Expo Preview</h3><button class="close-modal" data-modal-close>CL</button></div>
+      <p class="muted">A polished modal pattern for event previews, admissions callbacks, notices, and future backend-driven workflows.</p>
+      <button class="btn" data-modal-close>Got it</button>
+    </div>
+  </div>
+  <button class="fab btn" data-modal-open="eventModal">Ask</button>
+  <script src="app.js"></script>
+</body>
+</html>
